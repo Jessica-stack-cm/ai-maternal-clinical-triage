@@ -1,10 +1,18 @@
-import joblib
 import numpy as np
+import pandas as pd
 import streamlit as st
+from sklearn.ensemble import RandomForestClassifier
 
-bundle = joblib.load("maternal_triage_v1.joblib")
-model = bundle["model"]
-thresh = bundle["threshold"]
+@st.cache_resource
+def load_model():
+    df = pd.read_csv("maternal_clean.csv")
+    features = ["Age", "SystolicBP", "DiastolicBP", "BS", "BodyTemp", "HeartRate"]
+    model = RandomForestClassifier(n_estimators=200, random_state=42)
+    model.fit(df[features], df["is_high"])
+    return model
+
+model = load_model()
+thresh = 0.35
 
 st.title("Maternal Triage Queue Prototype")
 st.caption("Queue-priority demo only. Never clears a patient to go home.")
