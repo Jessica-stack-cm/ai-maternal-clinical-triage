@@ -4,7 +4,7 @@ Queue-priority prototype only. Never clears a patient to go home.
 
 - **Author:** Jessica Oboh-Kalu (`Jessica-stack-cm`)
 - **Focus:** Computer Science & AI — Health Informatics & Clinical Decision Support
-- **Live Interactive Demo:** [Launch Maternal Triage Queue App](PASTE_YOUR_STREAMLIT_LINK_HERE)
+- **Live Interactive Demo:** [Launch Maternal Triage Queue App](https://ai-maternal-clinical-triage-fzwhqeahanuadazj3qpqzz.streamlit.app/)
 
 ## 1. Clinical Motivation
 Inspired by 22 months of frontline maternal outreach and vital-signs triage observation at Eredo Primary Health Care (Lagos, Nigeria), where handwritten registers make urgent cases easy to miss in a busy queue.
